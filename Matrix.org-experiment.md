@@ -6,4 +6,6 @@ If you want to try things out, here's settings and suggested clients:
   - web client: https://riot.im/app/#/room/#freenode_#fosdem-video:matrix.org
   - android client: https://f-droid.org/packages/im.vector.alpha/
 
+Potential issues:
+- Replying to an irc /query (private chat request) will work, but how to query a freenode user from matrix?
 
