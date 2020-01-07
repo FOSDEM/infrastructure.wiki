@@ -6,9 +6,10 @@ If you want to try things out, here's settings and suggested clients:
   - web client: https://riot.im/app/#/room/#freenode_#fosdem-video:matrix.org
   - android client: https://f-droid.org/packages/im.vector.alpha/
 
-Settings to enable fuller matrix access to the channel:
+## Settings
+### Settings to enable fuller matrix access to the irc channel:
 - Get irc op status:
-  /msg ChanServ  OP #fosdem-video chanopuser
+  <pre>/msg ChanServ  OP #fosdem-video chanopuser</pre>
 - Chanopuser accepts bridging request:
 <pre>"This integration bridges an IRC channel into a Matrix room. Users in Matrix appear as real users in IRC and vice versa. Bridging must be authorised by a channel operator on the IRC side. PROVIDING A CHANNEL WILL CAUSE A BOT TO JOIN THAT CHANNEL."
 <MatrixBridge> @user.name:matrix.org has requested to bridge 'fosdem-video' (https://matrix.to/#/#fosdem-video:matrix.org) with #fosdem-video on this IRC network. Respond with 'yes' or 'y' to allow, or simply ignore 
@@ -16,6 +17,12 @@ Settings to enable fuller matrix access to the channel:
 12:25:34 <chanopuser> y
 12:25:35 <MatrixBridge> Thanks for your response, bridge request authorised.
 </pre>
+
+### Allow unregistered users into the irc channel
+This is a tradeoff for now. Get chanop, then set the access bits so matrix and irc can fully interact:
+<pre>
+/msg ChanServ  OP #fosdem-video chanopuser
+/msg chanserv set #fosdem-volunteers MLOCK -r</pre>
 
 ## Useful for using your irc nick on matrix
 https://gist.github.com/fstab/ce805d3001600ac147b79d413668770d
