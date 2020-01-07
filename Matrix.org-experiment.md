@@ -3,9 +3,10 @@ For FOSDEM 2020, we're experimenting with chat using matrix bridged to irc for #
 ## Usage
 If you want to try things out, here's settings and suggested clients:
 - matrix server: matrix.org
-- recommended client: riot.im
-  - web client: https://riot.im/app/#/room/#freenode_#fosdem-video:matrix.org
-  - android client: https://f-droid.org/packages/im.vector.alpha/
+### Clients
+- web: https://riot.im/app/#/room/#freenode_#fosdem-video:matrix.org
+- android: https://f-droid.org/packages/im.vector.alpha/
+- ncurses: https://matrix.org/docs/projects/client/weechat-matrix/
 
 ### Using your irc nick
 If you have a Freenode-registered nickname and want to use it from Matrix, you can do it like this:
