@@ -16,3 +16,6 @@ Settings to enable fuller matrix access to the channel:
 12:25:34 <chanopuser> y
 12:25:35 <MatrixBridge> Thanks for your response, bridge request authorised.
 </pre>
+
+## Useful for using your irc nick on matrix
+https://gist.github.com/fstab/ce805d3001600ac147b79d413668770d
