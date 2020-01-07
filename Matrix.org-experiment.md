@@ -1,4 +1,4 @@
-For FOSDEM 2020, we're experimenting with chat using matrix bridged to irc for #fosdem-video, #fosdem-network and #fosdem-volunteers. For those who prefer irc, nothing should change. Communication with matrix client users should just work, whether in the channel or in private.
+For FOSDEM 2020, we're experimenting with chat using matrix bridged to irc for #fosdem-video, #fosdem-network and #fosdem-volunteers. For those who prefer irc, nothing should change. Communication with matrix users should just work.
 
 ## Usage
 If you want to try things out, here's settings and suggested clients:
