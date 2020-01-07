@@ -1,13 +1,24 @@
 For FOSDEM 2020, we're experimenting with chat using matrix bridged to irc for #fosdem-video and possibly #fosdem-network. For those who prefer irc, nothing should change. Communication with matrix client users should just work, whether in the channel or in private.
 
+## Usage
 If you want to try things out, here's settings and suggested clients:
 - matrix server: matrix.org
 - recommended client: riot.im
   - web client: https://riot.im/app/#/room/#freenode_#fosdem-video:matrix.org
   - android client: https://f-droid.org/packages/im.vector.alpha/
 
-## Settings
-### Settings to enable fuller matrix access to the irc channel:
+### Using your irc nick
+If you have a Freenode-registered nickname and want to use it from Matrix, you can do it like this:
+
+1. Leave with your nick on IRC
+2. On Matrix, open a new chat (with vector.im this is the "+" sign on the bottom left)
+3. Invite `@appservice-irc:matrix.org` to the new chat
+4. Say `!nick <yournick>`
+5. A request for new chat with `NickServ` will pop up
+6. Accept it and identify yourself with your Freenode password (`identify <password>`)
+
+## Channel settings
+### Enable fuller matrix access to the irc channel:
 - Get irc op status:
   <pre>/msg ChanServ  OP #fosdem-video chanopuser</pre>
 - Chanopuser accepts bridging request:
@@ -18,7 +29,7 @@ If you want to try things out, here's settings and suggested clients:
 12:25:35 <MatrixBridge> Thanks for your response, bridge request authorised.
 </pre>
 
-### Allow unregistered users into the irc channel
+### Allow unregistered users into the channel
 This is a tradeoff for now. Get chanop, then set the access bits so matrix and irc can fully interact:
 <pre>
 /msg ChanServ  OP #fosdem-video chanopuser
