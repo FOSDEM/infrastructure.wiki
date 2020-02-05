@@ -30,5 +30,8 @@
    * k building switch  (powered off)
    * padlock code = 1981
 
+# notes for temporary cableing
+  * H building uses 4 rolls (those can go in the van to H building)
+
 
 
