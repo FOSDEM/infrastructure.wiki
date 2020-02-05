@@ -1,6 +1,6 @@
-= Network infrastructure permanently installed at the ULB. =
+# Network infrastructure permanently installed at the ULB.
 
-== cable ==
+## cable
 
  * cable plugged into core router <=> cable in corner of noc next to speaker 
  * cable in corner of noc next to speaker <=> ceiling over info-desk
@@ -15,7 +15,7 @@
  * AW-technical room <=> AP in corner right (in cable-guide at ceiling
 
 
-== switches ==
+## switches
 
  * AW building 
   * in small technical room next too stairs
