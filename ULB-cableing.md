@@ -28,7 +28,7 @@
    * core switch 
    * J switch  (powered off)
    * k building switch  (powered off)
-   * padlock code = 1981
+   * padlock code (ask wouter)
 
 # notes for temporary cableing
   * H building uses 4 rolls ( those can go in the van to H building )
