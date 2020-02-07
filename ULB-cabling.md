@@ -13,6 +13,7 @@
  * AW-technical room <=> AW.1.126 (in ceiling cable-guide)
  * AW-technical room <=> AP in corner left (in ceiling cable-guide)
  * AW-technical room <=> AP in corner right (in ceiling cable-guide)
+ * UA2.220 - 2 ends (see picture below) - need jacks and a cross connect cable
 
 
 ## Switches
@@ -34,4 +35,21 @@
   * H building uses 4 rolls (those can go in the van to H building )
   * AW needs 1 roll  (can go in the van to H building as well ) 
 
+# Pictures / images
+[TODO (WK): Better pictures next year ]
 
+AW Left
+
+![AW](https://photos.smugmug.com/photos/i-sL7RgZv/0/a874572b/S/i-sL7RgZv-S.jpg)
+
+UA2.220
+
+![](https://photos.smugmug.com/photos/i-Ns4nGFj/0/55bc6adc/S/i-Ns4nGFj-S.jpg)
+
+UB4.136
+
+![](https://photos.smugmug.com/photos/i-8mdVgBJ/0/1dfcc03e/S/i-8mdVgBJ-S.jpg)
+
+UB5 - Cabinet
+
+![](https://photos.smugmug.com/photos/i-5Cmr2XF/0/753b8159/S/i-5Cmr2XF-S.jpg)
